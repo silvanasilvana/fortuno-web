@@ -491,9 +491,13 @@ footer a {
         height: 50px;
     }
 
-    .logo {
-        font-size: 20px;
+   .logo {
+        display: flex;           /* 🔥 pone imagen y texto en línea */
+        align-items: center;     /* centra vertical */
+        gap: 15px;               /* espacio entre logo y texto */
+        font-size: 22px;
     }
+
 
     .sublogo {
         font-size: 12px;
@@ -507,24 +511,33 @@ footer a {
     /* Ocultar menú por defecto */
     nav {
         position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background-color: #c5b8aa!important; /* blanco sólido */
-    opacity: 1 !important;      
+        top: 70px;          /* ajusta según tu header */
+        right: 15px;        /* pegado a la derecha */
+        width: 200px;       /* 🔥 tamaño fijo más pequeño */
+        
+        background-color: rgba(197, 184, 170, 0.95);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        border-radius: 14px;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+
+        padding: 20px 0;
+
+        display: none;
         flex-direction: column;
         align-items: center;
-        display: none;
-        padding: 20px 0;
-        border-top: 1px solid #b89c75;
-        border-bottom: 1px solid #b89c75;
     }
 
-    nav a {
-        display: block;
-        margin: 10px 0;
-        font-size: 16px;
+    nav.active {
+        display: flex;
     }
+
+
+   nav a {
+    color: #3b2a12;      /* más oscuro */
+    font-weight: 600;    /* más grueso */
+}
 
     /* Cuando está activo */
     nav.active {
@@ -532,7 +545,10 @@ footer a {
     }
 }
     /* ===== HERO ===== */
-
+.logo-img {
+    position: static;
+    height: 70px;   /* 🔥 más grande */
+}
     .hero {
         flex-direction: column;
         padding: 40px 20px;
