@@ -1,0 +1,603 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Playfair Display', serif;
+    background-color: #e6e6e6;
+    color: #5a3e1b;
+}
+
+/* Línea superior */
+.top-bar {
+    height: 15px;
+    background-color: #b2a79b;
+}
+
+/* HEADER */
+
+header {
+    background-color: #c5b8aa;
+    text-align: center;
+    padding: 20px 0;
+
+    position: relative;   /* necesario para que absolute funcione */
+
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+}
+.logo-img {
+    height: 130px;
+    object-fit: contain;
+    position: absolute;   /* la saca del flujo */
+    left: 40px;           /* la colocas donde quieras */
+    top: 35px;            /* ajusta vertical */
+}
+.sublogo {
+    font-size: 14px;
+    margin-top: 5px;
+    letter-spacing: 1px;
+}
+
+nav {
+    margin-top: 15px;
+    border-top: 1px solid #b89c75;
+    border-bottom: 1px solid #b89c75;
+    padding: 10px 0;
+}
+
+
+nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    color: #5a3e1b;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #8c6a3f;
+}
+
+/* HERO */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+    padding: 60px 120px;
+    background-color: #f3eadf;
+}
+.btn-premium {
+    display: inline-block;   /* importante para que respete márgenes */
+    background: linear-gradient(145deg, #c89b3c, #a67c2d);
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    
+    margin-bottom: 40px;   /* más separación */
+    text-decoration: none; /* quita subrayado */
+}
+
+.hero-image {
+    width: 600px;
+    max-width: 100%;
+    display: block;
+    mix-blend-mode: multiply;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.3));
+    -webkit-mask-image: radial-gradient(circle at center, black 65%, transparent 100%);
+    mask-image: radial-gradient(circle at center, black 65%, transparent 100%);
+}
+
+.hero-right h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero-right p {
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+/* Botón premium */
+
+.btn-premium {
+    background: linear-gradient(145deg, #7d7661, #7d7661);
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    margin-bottom: 25px;
+}
+
+.btn-premium:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+}
+
+.hero-right ul {
+    list-style: none;
+}
+
+.hero-right li {
+    margin-bottom: 8px;
+}
+
+/* PREMIO DEL MES */
+
+.premio-mes {
+    background-color: #e8ded2;
+    text-align: center;
+    padding: 40px 100px;
+}
+
+/* Texto curvado */
+
+.titulo-curvo-svg {
+    margin-bottom: -35px;
+}
+
+.titulo-curvo-svg svg {
+    width: 650px;
+}
+
+/* TREBOL MÁS PEGADO */
+
+.trebol-dorado {
+    font-size: 42px;
+    margin-top: -80px;   /* MÁS pegado al arco */
+    margin-bottom: 10px;
+
+    background: linear-gradient(145deg, #7d7661, #7d7661);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 3px 6px rgba(0,0,0,0.25));
+}
+
+/* Texto descriptivo */
+
+.descripcion-premio {
+    max-width: 750px;
+    margin: 5px auto 30px auto;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #6b4f2a;
+}
+
+/* Contenido premio */
+
+.premio-contenido {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.anillo-img {
+    width: 150px;
+    border-radius: 20px;
+    filter: drop-shadow(0 12px 25px rgba(0,0,0,0.25));
+}
+
+.info-anillo {
+    text-align: left;
+}
+
+.info-anillo h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.info-anillo p {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+/* GANADOR */
+.ganador {
+    position: relative;
+    text-align: center;
+}
+
+/* PARTE SUPERIOR */
+.ganador-top {
+    background-color: #efefef;
+    padding: 60px 20px 200px 20px; /* 🔥 más espacio abajo */
+}
+
+
+/* PARTE INFERIOR */
+.ganador-bottom {
+    background-color: #9e9186;
+    padding: 120px 20px 60px 20px;
+}
+
+/* AVATAR CENTRADO ENTRE COLORES */
+.avatar {
+    position: absolute;
+    left: 50%;
+    top: 45%;
+    transform: translate(-50%, -50%);
+    
+    width: 210px;
+    height: 210px;
+    background-color: #dcdcdc;
+    border-radius: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    z-index: 5;
+}
+
+.avatar img {
+    width: 110px;
+    border-radius: 20px;  /* Curvatura suave */
+    width: 120px;
+}
+
+
+/* TITULOS */
+.ganador-top h2 {
+    font-size: 34px;
+    color: #7b5a2e;
+}
+
+.ganador-bottom h3 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.descripcion-ganador {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 14px;
+    line-height: 1.7;
+    color: white;
+}
+.subtext {
+    margin-bottom: 40px;  /* espacio debajo del texto */
+}
+
+.ver-reglas {
+    
+    background: linear-gradient(145deg, #d8cfc6, #c5b8aa);
+    margin-top: 100px;   /* 🔥 más espacio arriba */
+    margin-bottom: 35px;
+    color: #5a3e1b;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Hover elegante */
+.ver-reglas:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    background: linear-gradient(145deg, #e6ddd3, #cdbfae);
+}
+
+/* Click efecto */
+.ver-reglas:active {
+    transform: translateY(1px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+/* FOOTER */
+
+footer {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    font-size: 12px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+
+
+/* PAGINA REGLAS */
+
+.pagina-reglas {
+    background-color: #f3eadf;
+    padding: 80px 120px;
+    min-height: 70vh;
+}
+
+.pagina-reglas h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #7b5a2e;
+}
+
+.pagina-reglas p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    max-width: 900px;
+}
+
+.pagina-reglas ul {
+    margin-bottom: 30px;
+    padding-left: 20px;
+}
+
+.pagina-reglas li {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+
+/* ============================= */
+/*        CARRUSEL SECTION       */
+/* ============================= */
+
+.carrusel-section {
+    width: 100%;
+    padding: 120px 0;
+    background: linear-gradient(to bottom, #ffffff 0%, #f4efe8 100%);
+    text-align: center;
+    position: relative;
+    border-top: 1px solid #e6ded2;
+    border-bottom: 1px solid #e6ded2;
+}
+
+.titulo-carrusel {
+    font-size: 48px;
+    margin-bottom: 70px;
+    font-family: 'Playfair Display', serif;
+    color: #5a3e1b;
+    letter-spacing: 2px;
+}
+
+.carrusel {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Degradado en los lados (efecto premium) */
+.carrusel::before,
+.carrusel::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 150px;
+    height: 100%;
+    z-index: 2;
+}
+
+.carrusel::before {
+    left: 0;
+    background: linear-gradient(to right, #f4efe8 0%, transparent 100%);
+}
+
+.carrusel::after {
+    right: 0;
+    background: linear-gradient(to left, #f4efe8 0%, transparent 100%);
+}
+
+.carrusel-track {
+    display: flex;
+    width: calc(300px * 10);
+    animation: scroll 30s linear infinite;
+}
+
+.carrusel-track img {
+    width: 300px;
+    height: 380px;
+    object-fit: cover;
+    margin-right: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+    transition: transform 0.4s ease;
+}
+
+.carrusel-track img:hover {
+    transform: scale(1.05);
+}
+
+/* Animación infinita suave */
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-300px * 5 - 150px));
+    }
+}
+
+
+/* ===================================== */
+/*             RESPONSIVE MOVIL          */
+/* ===================================== */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+
+    header {
+        padding: 25px 15px;
+    }
+
+    .logo-img {
+        position: static;
+        height: 80px;
+        margin-bottom: 10px;
+    }
+
+    nav {
+        padding: 8px 0;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px 0;
+        font-size: 14px;
+    }
+
+    /* HERO */
+
+    .hero {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .hero-right h2 {
+        font-size: 28px;
+    }
+
+    .hero-right p {
+        font-size: 15px;
+    }
+
+    .btn-premium {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    /* PREMIO DEL MES */
+
+    .premio-mes {
+        padding: 50px 20px;
+    }
+
+    .titulo-curvo-svg svg {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .trebol-dorado {
+        font-size: 32px;
+        margin-top: -40px;
+    }
+
+    .descripcion-premio {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    .premio-contenido {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .info-anillo {
+        text-align: center;
+    }
+
+    /* GANADOR */
+
+    .ganador-top {
+        padding: 50px 20px 150px 20px;
+    }
+
+    .ganador-bottom {
+        padding: 140px 20px 50px 20px;
+    }
+
+    .avatar {
+        width: 150px;
+        height: 150px;
+        top: 48%;
+    }
+
+    .avatar img {
+        width: 80px;
+    }
+
+    .ganador-top h2 {
+        font-size: 24px;
+    }
+
+    .ganador-bottom h3 {
+        font-size: 22px;
+    }
+
+    .descripcion-ganador {
+        font-size: 13px;
+        padding: 0 10px;
+    }
+
+    /* CARRUSEL */
+
+    .carrusel-section {
+        padding: 80px 0;
+    }
+
+    .titulo-carrusel {
+        font-size: 28px;
+        margin-bottom: 40px;
+    }
+
+    .carrusel-track img {
+        width: 200px;
+        height: 260px;
+        margin-right: 20px;
+    }
+
+    /* REGLAS */
+
+    .pagina-reglas {
+        padding: 50px 20px;
+    }
+
+    .pagina-reglas h2 {
+        font-size: 26px;
+    }
+
+    .pagina-reglas p,
+    .pagina-reglas li {
+        font-size: 14px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        padding: 20px;
+    }
+
+    footer a {
+        display: block;
+        margin: 5px 0;
+    }
+}
